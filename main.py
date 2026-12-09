@@ -4,7 +4,7 @@ import map1
 
 pg.init()
 
-screen = pg.display.set_mode((WIDTH, HEIGHT))
+screen = pg.display.set_mode((WIDTH, HEIGHT), pg.SCALED | pg.FULLSCREEN)
 
 tiles = pg.sprite.Group()
 map1.create_map(map1.MAP1, tiles)
