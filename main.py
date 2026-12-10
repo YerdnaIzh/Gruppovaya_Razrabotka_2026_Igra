@@ -25,7 +25,7 @@ def main():
         screen.fill("cyan")
         tiles.draw(screen)
         pg.draw.line(screen, "red", (WIDTH - 40, 10), (WIDTH - 10, 40), 3)
-        pg.draw.line(screen, "red", (WIDTH - 40, 40), (WIDTH - 10, 10), 3)
+        pg.draw.line(screen, "black", (WIDTH - 40, 40), (WIDTH - 10, 10), 3)
 
         pg.display.update()
         pg.time.delay(1000 // 60)
