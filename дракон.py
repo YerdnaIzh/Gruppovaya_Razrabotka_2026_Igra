@@ -1,3 +1,6 @@
+import random
+import pygame
+
 class Dragon:
     def __init__(self, name, color, age):
         self.name = name
@@ -41,10 +44,6 @@ print(f"Цвет: {my_dragon.color}")
 print(f"Возраст: {my_dragon.age} лет")
 print(f"Уровень голода: {my_dragon.hunger_level}")
 
-вторая часть
-
-import pygame
-import random
 
 class Mob(pygame.sprite.Sprite):
     def __init__(self, screen):
@@ -63,7 +62,7 @@ class Mob(pygame.sprite.Sprite):
         # Двигаем врага вниз
         self.rect.y += self.speedy
         # Если враг вышел за экран, возвращаемся наверх
-        if self.rect.y > screen.get_height():
+        if self.rect.y >self.screen.get_height():
             self.rect.y = 0
             # Случайное новое положение по горизонтали
-            self.rect.x = random.randint(0, screen.get_width() - self.rect.width)
+            self.rect.x = random.randint(0, self.screen.get_width() - self.rect.width)
